@@ -1,0 +1,54 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
+int main()
+{
+    char caract;
+    int tmp;
+    short peque;
+    int ent;
+    float real;
+    long largo;
+    double dob;
+    float rango;
+
+
+    printf("La cantidad de Bytes que tiene un caracter es: %d\n", sizeof(caract));
+    tmp=sizeof(caract)*8;
+    printf("Los bits: %d\n", tmp);
+    rango= pow(2,tmp);
+    printf("Rango: %f\n", rango);
+
+    printf("La cantidad de Bytes que tiene un short es: %d\n", sizeof(peque));
+    tmp=sizeof(peque)*8;
+    printf("Los bits: %d\n", tmp);
+    rango= pow(2,tmp);
+    printf("Rango: %f\n", rango);
+
+    printf("La cantidad de Bytes que tiene un int es: %d\n", sizeof(ent));
+     tmp=sizeof(ent)*8;
+    printf("Los bits: %d\n", tmp);
+    rango= pow(2,tmp);
+    printf("Rango: %f\n", rango);
+
+    printf("La cantidad de Bytes que tiene un float es: %d\n", sizeof(real));
+    tmp=sizeof(real)*8;
+    printf("Los bits: %d\n", tmp);
+    rango= pow(2,tmp);
+    printf("Rango: %f\n", rango);
+
+    printf("La cantidad de Bytes que tiene un long es: %d\n", sizeof(largo));
+    tmp=sizeof(largo)*8;
+    printf("Los bits: %d\n", tmp);
+    rango= pow(2,tmp);
+    printf("Rango: %f\n", rango);
+
+    printf("La cantidad de Bytes que tiene un Double es: %d\n", sizeof(dob));
+    tmp=sizeof(dob)*8;
+    printf("Los bits: %d\n", tmp);
+    rango= pow(2,tmp);
+    printf("Rango: %f\n", rango);
+
+    return 0;
+}
